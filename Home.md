@@ -40,7 +40,6 @@
 	* to run a cell with code lines, use "Ctrl + Enter" (or the button "Run")
 	* Remember to always shutdown the kernel after using each notebook
 		* Kernel --> Shutdown
-	* Have fun!
 
 ### Get Organized: Each project can be represented as its own directory inside the main directory of DBsimilarity
 * Download the main DBsimilarity directory to a local of choice on your computer
@@ -66,7 +65,7 @@
 
 
 
-## Let us know how to help 
+## Let us know how to help
 
 ricardo_mborges@ufrj.br
 
@@ -81,3 +80,5 @@ orcid.org/0000-0002-7662-6734
 https://www.researchgate.net/profile/Ricardo_Borges4
 
 http://laabioippn.wordpress.com/
+
+### __Have FUN!__
