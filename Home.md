@@ -50,14 +50,6 @@
 	* users should copy and rename each .ipynb file (notebook) according to their projects 
 	* users should delete unused options from each .ipynb file (notebook) according to their projects
 
-## Options to Help
-
-
-
-## References and suggested uses
-
-
-
 ## Visit other of our tool
 ##### DAFdiscovery: https://github.com/RicardoMBorges/DAFdiscovery
 
