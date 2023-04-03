@@ -30,16 +30,21 @@
 		* SEABORN: type “pip install -U  seaborn”
 
 #### TIPS to know about Python and Jupyter Notebook:
-	* Jupyter is a web application used to create documents that integrate codes, information text, and results
-		* each notebook document (.ipynb) is separated into cells that can be used for codes, texts, and others
-		* Markdown: when a cell is set as Markdown, users can add text as a markup language to provide information for other users
-		* Code: when a cell is set as Code, users can add code lines for programming
-	* use %pwd to print the current directory
-	* use %ls to show all files in the current directory
-	* use %Who to list all variables
-	* to run a cell with code lines, use "Ctrl + Enter" (or the button "Run")
-	* Remember to always shutdown the kernel after using each notebook
-		* Kernel --> Shutdown
+* Jupyter is a web application used to create documents that integrate codes, information text, and results
+
+	* each notebook document (.ipynb) is separated into cells that can be used for codes, texts, and others
+
+	* Markdown: when a cell is set as Markdown, users can add text as a markup language to provide information for other users
+
+	* Code: when a cell is set as Code, users can add code lines for programming
+
+* use %pwd to print the current directory
+* use %ls to show all files in the current directory
+* use %Who to list all variables
+* to run a cell with code lines, use "Ctrl + Enter" (or the button "Run")
+* Remember to always shutdown the kernel after using each notebook
+
+	* Kernel --> Shutdown
 
 ### Get Organized: Each project can be represented as its own directory inside the main directory of DBsimilarity
 * Download the main DBsimilarity directory to a local of choice on your computer
