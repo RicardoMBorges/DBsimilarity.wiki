@@ -1,4 +1,4 @@
-## Welcome to the DBsimilarity wiki!
+## _Welcome to the DBsimilarity wiki!_
 
 ## Detailed Tutorial
 
