@@ -1,0 +1,83 @@
+## Welcome to the DBsimilarity wiki!
+
+## Detailed Tutorial
+
+#### Basics on Jupyter Notebook
+* Jupyter Notebooks are completely free and users can download them on their own or as part of Anaconda (recommended) 
+* Install Jupyter Notebooks through Anaconda at https://anaconda.org/
+* Install RDKit following their installation guide at https://www.rdkit.org/docs/Install.html
+  * users will be suggested to create an environment for RDKit
+  * users must install all the dependencies inside the newly created RDKit environment
+* Then, from the Anaconda Prompt, type: 
+  * cd [_environment name_]/bin
+  * source activate
+  
+* Open Jupyter Notebook from the Anaconda suite or using the 'Anaconda Prompt' (installed together with Anaconda)
+  * we recommend adding the 'Anaconda prompt' to *favorites* (or Start in Windows) for easy access
+  * Users might want to open Jupyter Notebook directly on the directory they want to work on
+  * to open Jupyter Notebook on a specific directory, users can type: jupyter notebook [e.g. D:\Github || _desired path_]
+
+* Once Jyputer Notebook is opened, navigate to the directory where DBsimilarity was saved to open the notebooks (.ipynb files)
+* Dependencies required 
+	* Open 'Anaconda Prompt' command line and install the packages:
+		* NUMPY: type “pip install -U  numpy”
+		* PANDAS: type “pip install -U  pandas”
+		* IPYMPL: type “pip install -U  ipympl”
+		* PLOTLY: type “pip install -U  plotly”
+		* KALEIDO: type “pip install -U  kaleido”
+		* MATPLOTLIC: type “pip install -U  matplotlib”
+		* SCIKIT-LEARN: type “pip install -U  scikit-learn”
+		* SEABORN: type “pip install -U  seaborn”
+
+#### TIPS to know about Python and Jupyter Notebook:
+	* Jupyter is a web application used to create documents that integrate codes, information text, and results
+		* each notebook document (.ipynb) is separated into cells that can be used for codes, texts, and others
+		* Markdown: when a cell is set as Markdown, users can add text as a markup language to provide information for other users
+		* Code: when a cell is set as Code, users can add code lines for programming
+	* use %pwd to print the current directory
+	* use %ls to show all files in the current directory
+	* use %Who to list all variables
+	* to run a cell with code lines, use "Ctrl + Enter" (or the button "Run")
+	* Remember to always shutdown the kernel after using each notebook
+		* Kernel --> Shutdown
+	* Have fun!
+
+### Get Organized: Each project can be represented as its own directory inside the main directory of DBsimilarity
+* Download the main DBsimilarity directory to a local of choice on your computer
+	* using the dropdown button "Code", click on Download ZIP to download the full contend
+
+* Each project should be organized as a new directory inside the main DBsimilarity directory with all necessary inputs
+* The .ipynb files (notebooks) should also be located in this main directory
+	* users should copy and rename each .ipynb file (notebook) according to their projects 
+	* users should delete unused options from each .ipynb file (notebook) according to their projects
+
+## Options to Help
+
+
+
+## References and suggested uses
+
+
+
+## Visit other of our tool
+##### DAFdiscovery: https://github.com/RicardoMBorges/DAFdiscovery
+
+##### NMRfilter: https://github.com/stefhk3/nmrfilter
+
+
+
+## Let us know how to help 
+
+ricardo_mborges@ufrj.br
+
+Walter Mors Institute of Research on Natural Products
+
+Federal University of Rio de Janeiro, Brazil
+
+https://www.researchgate.net/profile/Ricardo_Borges4
+
+orcid.org/0000-0002-7662-6734
+
+https://www.researchgate.net/profile/Ricardo_Borges4
+
+http://laabioippn.wordpress.com/
