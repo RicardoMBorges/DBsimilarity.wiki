@@ -72,7 +72,7 @@
 ### Similarity Network on Cytoscape
 * Users are pointed to Cytoscape to plot their similarity networks.
      * Using Cytoscape: File → Import → Network from File
-     * Select the CSV file produced at the end of DBsimilarity, opting for the first two columns as 'Source' and 'Target'
+       * Select the CSV file produced at the end of DBsimilarity, opting for the first two columns as 'Source' and 'Target'
      * Once the networks are plotted, users can import other CSV files as node attributes: File → Import → Table from File
 
 
