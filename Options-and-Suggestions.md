@@ -22,3 +22,27 @@ Users can apply DBsimilarity to several cases:
 * Chemotaxonomy studies by color-coding and plotting the occurrence of compounds in different species
 
 * Review biosynthesis pathways from co-occurring compounds in target specimens 
+
+## Help
+* Convert from SDF to CSV 
+
+            from rdkit.Chem import PandasTools
+            fn = [path... .sdf]
+            df = PandasTools.LoadSDF(fn, embedProps=True, molColName=None, smilesName='smiles')
+            df.to_csv('[filename].csv')`
+
+* Rename columns
+
+            df2 = df.rename(columns={'OldHeader1': 'NewHeaders1', 'OldHeader2': 'NewHeaders2', 'OldHeader3': 'NewHeaders3'})
+
+* Filter only selected columns
+     
+            df2 = df[['Header1','Header2']]
+
+* Remove selected columns
+
+            df2 = df.loc[:,'Header']
+
+* Save dataframe into CSV
+
+            df.to_csv('filename.csv', sep=';', index=False)
