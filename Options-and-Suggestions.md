@@ -27,7 +27,7 @@ Users can apply DBsimilarity to several cases:
 * Convert from SDF to CSV 
 
             from rdkit.Chem import PandasTools
-            fn = [path... .sdf]
+            fn = [path...filename.sdf]
             df = PandasTools.LoadSDF(fn, embedProps=True, molColName=None, smilesName='smiles')
             df.to_csv('[filename].csv')`
 
