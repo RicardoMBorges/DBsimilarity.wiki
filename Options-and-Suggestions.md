@@ -33,7 +33,9 @@ Users can apply DBsimilarity to several cases:
 
 * Rename columns
 
-            df2 = df.rename(columns={'OldHeader1': 'NewHeaders1', 'OldHeader2': 'NewHeaders2', 'OldHeader3': 'NewHeaders3'})
+            df2 = df.rename(columns={'OldHeader1': 'NewHeaders1', ...
+               'OldHeader2': 'NewHeaders2', ...
+               'OldHeader3': 'NewHeaders3'})
 
 * Filter only selected columns
      
