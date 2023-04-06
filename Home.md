@@ -55,6 +55,15 @@
 	* users should copy and rename each .ipynb file (notebook) according to their projects 
 	* users should delete unused options from each .ipynb file (notebook) according to their projects
 
+### Structure Classifications
+* Structure classifications can be achieved through ClassyFire (Djoumbou et al 2016) and NPClassifier (Kim et al 2021)
+        * ClassyFire is available on a web server that assigns a hierarchical taxonomy to chemical structures based on their InChIKey strings.
+            * Users can open the saved CSV file and copy the InChIKey column to past at https://cfb.fiehnlab.ucdavis.edu/
+        * NPClassifier is a machine learning-based method that uses SMILES strings to predict and classify natural products with a taxonomy linked to biosynthetic pathways and structural features.
+            * The CSV file is produced by the script in the right format to be submitted in the GNPS platform using the NPClassifier method
+
+
+
 ## Visit other of our tool
 ##### DAFdiscovery: https://github.com/RicardoMBorges/DAFdiscovery
 
