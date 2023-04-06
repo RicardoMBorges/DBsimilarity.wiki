@@ -56,12 +56,24 @@
 	* users should delete unused options from each .ipynb file (notebook) according to their projects
 
 ### Structure Classifications
-* Structure classifications can be achieved through ClassyFire (Djoumbou et al 2016) and NPClassifier (Kim et al 2021)
+* Structure classifications can be achieved through ClassyFire (Djoumbou et al 2016) and NPClassifier (Kim et al 2021).
      * ClassyFire is available on a web server that assigns a hierarchical taxonomy to chemical structures based on their InChIKey strings.
           * Users can open the saved CSV file and copy the InChIKey column to past at https://cfb.fiehnlab.ucdavis.edu/
      * NPClassifier is a machine learning-based method that uses SMILES strings to predict and classify natural products with a taxonomy linked to biosynthetic pathways and structural features.
-          * The CSV file is produced by the script in the right format to be submitted in the GNPS platform using the NPClassifier method
+          * The CSV file is produced by the script in the right format to be submitted in the GNPS platform using the NPClassifier method.
 
+### Aid for dereplication on MS and NMR
+* DBsimilarity produces the CSV file in the right format to be used on MZMine for annotation using the access Custom Database using MS (at level 1).
+     * MZMine is open-source and vendor-free software designed for MS data processing, which is mainly used for chromatographic peak detection and deconvolution based on the MS data associated with each mass spectrum.
+
+* DBsimilarity also produces the CSV file (candidate list) in the right format to be used on NMRfilter (https://github.com/stefhk3/nmrfilter) for compound annotation using 2D NMR.
+     * NMRfilter is open-source and vendor-free software designed to enable compound annotations using 2D NMR data.
+
+### Similarity Network on Cytoscape
+* Users are pointed to Cytoscape to plot their similarity networks.
+     * Using Cytoscape: File → Import → Network from File
+     * Select the CSV file produced at the end of DBsimilarity, opting for the first two columns as 'Source' and 'Target'
+     * Once the networks are plotted, users can import other CSV files as node attributes: File → Import → Table from File
 
 
 ## Visit other of our tool
