@@ -1,7 +1,5 @@
 ## _Welcome to the DBsimilarity wiki!_
 
-## Detailed Tutorial
-
 #### Basics on Jupyter Notebook
 * Jupyter Notebooks are completely free and users can download them on their own or as part of Anaconda (recommended) 
 * Install Jupyter Notebooks through Anaconda at https://anaconda.org/
