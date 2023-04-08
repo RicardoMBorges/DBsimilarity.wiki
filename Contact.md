@@ -1,6 +1,8 @@
 ## Let us know how to help
 
-e-mail: ricardo_mborges@ufrj.br    Twitter: @borgesmricardo
+e-mail: ricardo_mborges@ufrj.br    
+
+Twitter: @borgesmricardo
 
 Walter Mors Institute of Research on Natural Products
 
