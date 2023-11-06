@@ -29,10 +29,8 @@
 
 #### Organization of DB_similarity_ Projects:
 * Each DB_similarity_project should be contained in its own directory
-
-* In this directory, users must have the .csv source files to be used as "df_target" inside DB_similarity_
-
-* The filename for this source .csv file must be the same as the DB_similarity_project 
+  * In this directory, users must have the .csv source files to be used as "df_target" inside DB_similarity_
+  * The filename for this source .csv file must be the same as the DB_similarity_project 
 
 
 #### TIPS to know about Python and Jupyter Notebook:
