@@ -1,4 +1,4 @@
-## _Welcome to the DBsimilarity wiki!_
+## _Welcome to the DB_similarity_ wiki!_
 
 #### Basics on Jupyter Notebook
 * Jupyter Notebooks are completely free and users can download them on their own or as part of Anaconda (recommended) 
@@ -15,17 +15,25 @@
   * Users might want to open Jupyter Notebook directly on the directory they want to work on
   * to open Jupyter Notebook on a specific directory, users can type: jupyter notebook [e.g. D:\Github || _desired path_]
 
-* Once Jyputer Notebook is opened, navigate to the directory where DBsimilarity was saved to open the notebooks (.ipynb files)
-* Dependencies required 
-	* Open 'Anaconda Prompt' command line and install the packages:
-		* NUMPY: type “pip install -U  numpy”
-		* PANDAS: type “pip install -U  pandas”
-		* IPYMPL: type “pip install -U  ipympl”
-		* PLOTLY: type “pip install -U  plotly”
-		* KALEIDO: type “pip install -U  kaleido”
-		* MATPLOTLIC: type “pip install -U  matplotlib”
-		* SCIKIT-LEARN: type “pip install -U  scikit-learn”
-		* SEABORN: type “pip install -U  seaborn”
+`* Once Jyputer Notebook is opened, navigate to the directory where DB_similarity_ was saved to open the notebooks (.ipynb files)`
+`* Dependencies required `
+	`* Open 'Anaconda Prompt' command line and install the packages:`
+		`* NUMPY: type “pip install -U  numpy”`
+		`* PANDAS: type “pip install -U  pandas”`
+		`* IPYMPL: type “pip install -U  ipympl”`
+		`* PLOTLY: type “pip install -U  plotly”`
+		`* KALEIDO: type “pip install -U  kaleido”`
+		`* MATPLOTLIC: type “pip install -U  matplotlib”`
+		`* SCIKIT-LEARN: type “pip install -U  scikit-learn”`
+		`* SEABORN: type “pip install -U  seaborn”`
+
+#### Organization of DB_similarity_ Projects:
+* Each DB_similarity_project should be contained in its own directory
+
+* In this directory, users must have the .csv source files to be used as "df_target" inside DB_similarity_
+
+* The filename for this source .csv file must be the same as the DB_similarity_project 
+
 
 #### TIPS to know about Python and Jupyter Notebook:
 * Jupyter is a web application used to create documents that integrate codes, information text, and results
