@@ -7,8 +7,8 @@
   * users will be suggested to create an environment for RDKit
   * users must install all the dependencies inside the newly created RDKit environment
 * Then, from the Anaconda Prompt, type: 
-  * 'cd [_environment name_]/bin'
-  * 'source activate'
+  'cd [_environment name_]/bin'
+  'source activate'
   
 * Open Jupyter Notebook from the Anaconda suite or using the 'Anaconda Prompt' (installed together with Anaconda)
   * we recommend adding the 'Anaconda prompt' to *favorites* (or Start in Windows) for easy access
